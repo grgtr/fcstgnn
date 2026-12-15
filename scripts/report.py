@@ -152,7 +152,7 @@ def main():
     sizes={folder:sum(p.stat().st_size for p in Path(folder).rglob("*") if p.is_file())/2**30 for folder in ["data","runs",".venv"]}
     text+=["",f"Логический объём данных {sizes['data']:.2f} ГиБ, запусков {sizes['runs']:.2f} ГиБ, окружения {sizes['.venv']:.2f} ГиБ. Общие файлы кеша uv могут занимать меньше физического места. Свободно в WSL {shutil.disk_usage('.').free/2**30:.1f} ГиБ.",
            "","## Диагностика","","Тонкие линии соответствуют отдельным запускам, тёмная линия показывает среднее. На графике функции потерь шкала логарифмическая. Повторные прогнозы одного объекта в разных запусках не являются независимыми наблюдениями.",
-           "","![Обучение](loss.png)","","![Валидация](validation.png)","","![Ошибки RUL](rul.png)","","![Классификация](confusion.png)","","[Журнал](../JOURNAL.md) · [Инструкции](../README.md) · [Конфигурации](../configs/models.json)"]
+           "","![Обучение](loss.png)","","![Валидация](validation.png)","","![Ошибки RUL](rul.png)","","![Классификация](confusion.png)","","[Инструкции](../ABOUT.md) · [Конфигурации](../configs/models.json)"]
     tmp=OUT/"report.tmp"
     tmp.write_text("\n".join(text)+"\n")
     tmp.replace(OUT/"REPRODUCTION.md")
