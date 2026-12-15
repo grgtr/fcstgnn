@@ -1,0 +1,19 @@
+{
+  "name": "HAR",
+  "seed": 2,
+  "github": {
+    "epoch": 41,
+    "validation": 99.04826648538409,
+    "accuracy": 95.96199524940617,
+    "macro_f1": 95.96561040592314
+  },
+  "validation_only": {
+    "epoch": 41,
+    "validation": 99.04826648538409,
+    "accuracy": 95.96199524940617,
+    "macro_f1": 95.96561040592314
+  },
+  "seconds": 23.948301738999362,
+  "epochs": 41,
+  "peak_cuda_mib": 201.54638671875
+}

@@ -1,0 +1,63 @@
+{
+  "dataset": "ISRUC",
+  "seed": 4,
+  "params": {
+    "num_sensor": 10,
+    "n_class": 5,
+    "max_rul": 125,
+    "drop_last": false,
+    "epoch": 41,
+    "k": 1,
+    "decay": 0.8,
+    "pool_choice": "mean",
+    "moving_window": [
+      2,
+      2
+    ],
+    "stride": [
+      1,
+      2
+    ],
+    "lr": 0.001,
+    "batch_size": 100,
+    "window_sample": 300,
+    "conv_time_CNN": 6,
+    "lstmout_dim": 24,
+    "lstmhidden_dim": 24,
+    "hidden_dim": 16,
+    "conv_kernel": 5,
+    "dropout": 0.4,
+    "patch_size": 75,
+    "conv_out": 12,
+    "num_windows": 5,
+    "time_denpen_len": 4
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "trainable": 51805,
+  "data": {
+    "shape": [
+      8589,
+      10,
+      300
+    ],
+    "split": [
+      5149,
+      1712,
+      1728
+    ],
+    "lengths": [
+      924,
+      911,
+      794,
+      764,
+      914,
+      823,
+      784,
+      970,
+      939,
+      766
+    ],
+    "sha256": "6e35dc0bc61ec0e17a6eefce4ab098189ad7774e77c8175bcfadd7f07ff8d74e"
+  }
+}

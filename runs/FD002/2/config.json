@@ -1,0 +1,55 @@
+{
+  "dataset": "FD002",
+  "seed": 2,
+  "params": {
+    "num_sensor": 14,
+    "n_class": 1,
+    "max_rul": 125,
+    "drop_last": false,
+    "epoch": 41,
+    "k": 1,
+    "batch_size": 100,
+    "conv_kernel": 2,
+    "lr": 0.001,
+    "moving_window": [
+      2,
+      2
+    ],
+    "stride": [
+      1,
+      2
+    ],
+    "pool_choice": "mean",
+    "decay": 0.7,
+    "data_sub": 2,
+    "patch_size": 5,
+    "conv_out": 7,
+    "num_windows": 14,
+    "lstmout_dim": 12,
+    "hidden_dim": 8,
+    "window_sample": 50,
+    "conv_time_CNN": 10,
+    "lstmhidden_dim": 8,
+    "time_denpen_len": 10
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "trainable": 28073,
+  "data": {
+    "shape": [
+      41278,
+      14,
+      50
+    ],
+    "split": [
+      32816,
+      8203,
+      259
+    ],
+    "lengths": [
+      41019,
+      259
+    ],
+    "sha256": "018b0e890d521dc80baae95c611950cea0056de09dc24f3e22b003e202322f7c"
+  }
+}

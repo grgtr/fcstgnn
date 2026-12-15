@@ -1,0 +1,538 @@
+[
+  {
+    "epoch": 1,
+    "loss": 1.2872964373001685,
+    "validation": 56.834112149532714,
+    "test": {
+      "accuracy": 59.25925925925925,
+      "macro_f1": 47.98563063386008
+    },
+    "seconds": 1.6442653860012797,
+    "elapsed": 3.5676725169996644,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.77734375,
+    "available_ram_mib": 12641.359375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5853004455566
+  },
+  {
+    "epoch": 2,
+    "loss": 0.8673258526967123,
+    "validation": 58.703271028037385,
+    "test": {
+      "accuracy": 59.895833333333336,
+      "macro_f1": 54.297494921077984
+    },
+    "seconds": 0.6303328150006564,
+    "elapsed": 4.210879375999866,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.80859375,
+    "available_ram_mib": 12637.34375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5832176208496
+  },
+  {
+    "epoch": 3,
+    "loss": 0.6969136102841451,
+    "validation": 65.24532710280374,
+    "test": {
+      "accuracy": 70.54398148148148,
+      "macro_f1": 66.43000931137962
+    },
+    "seconds": 0.624343248000514,
+    "elapsed": 4.8480824239995854,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8125,
+    "available_ram_mib": 12638.10546875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5823783874512
+  },
+  {
+    "epoch": 4,
+    "loss": 0.6290221684254133,
+    "validation": 70.61915887850468,
+    "test": {
+      "accuracy": 73.0324074074074,
+      "macro_f1": 71.51684865593828
+    },
+    "seconds": 0.6233295710007951,
+    "elapsed": 5.4842955699987215,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8125,
+    "available_ram_mib": 12638.21875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5815391540527
+  },
+  {
+    "epoch": 5,
+    "loss": 0.5904847549704405,
+    "validation": 75.0,
+    "test": {
+      "accuracy": 78.76157407407408,
+      "macro_f1": 76.77705984065761
+    },
+    "seconds": 0.623640671999965,
+    "elapsed": 6.120655438999165,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.82421875,
+    "available_ram_mib": 12636.84375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5806999206543
+  },
+  {
+    "epoch": 6,
+    "loss": 0.5710383854233302,
+    "validation": 74.29906542056075,
+    "seconds": 0.5511142579998705,
+    "elapsed": 6.684917543998381,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.82421875,
+    "available_ram_mib": 12637.546875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5806999206543
+  },
+  {
+    "epoch": 7,
+    "loss": 0.5428131813040147,
+    "validation": 69.1588785046729,
+    "seconds": 0.5466216580007313,
+    "elapsed": 7.245470303998445,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.82421875,
+    "available_ram_mib": 12637.04296875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.580696105957
+  },
+  {
+    "epoch": 8,
+    "loss": 0.5273527978704526,
+    "validation": 75.4088785046729,
+    "test": {
+      "accuracy": 77.83564814814815,
+      "macro_f1": 75.74341000743088
+    },
+    "seconds": 0.6179232819995377,
+    "elapsed": 7.87574547999975,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.82421875,
+    "available_ram_mib": 12637.578125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5798568725586
+  },
+  {
+    "epoch": 9,
+    "loss": 0.528246535704686,
+    "validation": 73.42289719626169,
+    "seconds": 0.5457902910002304,
+    "elapsed": 8.433551518999593,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.82421875,
+    "available_ram_mib": 12636.4453125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5798568725586
+  },
+  {
+    "epoch": 10,
+    "loss": 0.5143998654989096,
+    "validation": 76.4018691588785,
+    "test": {
+      "accuracy": 78.58796296296296,
+      "macro_f1": 76.39618210669585
+    },
+    "seconds": 0.6188070150001295,
+    "elapsed": 9.066205119999722,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.83203125,
+    "available_ram_mib": 12637.04296875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5790176391602
+  },
+  {
+    "epoch": 11,
+    "loss": 0.48444601664176357,
+    "validation": 76.46028037383178,
+    "test": {
+      "accuracy": 79.39814814814815,
+      "macro_f1": 76.9725154188008
+    },
+    "seconds": 0.6228278800008411,
+    "elapsed": 9.701683131999744,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.83203125,
+    "available_ram_mib": 12637.82421875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5781784057617
+  },
+  {
+    "epoch": 12,
+    "loss": 0.4942472198834786,
+    "validation": 77.16121495327103,
+    "test": {
+      "accuracy": 78.93518518518519,
+      "macro_f1": 77.19788251102818
+    },
+    "seconds": 0.6220923309992941,
+    "elapsed": 10.338046901999405,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.83203125,
+    "available_ram_mib": 12633.953125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.577335357666
+  },
+  {
+    "epoch": 13,
+    "loss": 0.4880186388125786,
+    "validation": 76.2266355140187,
+    "seconds": 0.5398803509997379,
+    "elapsed": 10.890637959999367,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12634.50390625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5773315429688
+  },
+  {
+    "epoch": 14,
+    "loss": 0.46079675452067304,
+    "validation": 74.41588785046729,
+    "seconds": 0.5421305939999002,
+    "elapsed": 11.44502301600005,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12634.75,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5773315429688
+  },
+  {
+    "epoch": 15,
+    "loss": 0.44744606889211214,
+    "validation": 77.92056074766354,
+    "test": {
+      "accuracy": 79.97685185185185,
+      "macro_f1": 77.80251036624101
+    },
+    "seconds": 0.617320989998916,
+    "elapsed": 12.075111492998985,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12636.81640625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5764923095703
+  },
+  {
+    "epoch": 16,
+    "loss": 0.44284863483447295,
+    "validation": 76.75233644859813,
+    "seconds": 0.5488300150009309,
+    "elapsed": 12.636714796999513,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12637.0,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5764923095703
+  },
+  {
+    "epoch": 17,
+    "loss": 0.4346493686047884,
+    "validation": 74.24065420560748,
+    "seconds": 0.5479206109994266,
+    "elapsed": 13.197349743999439,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12638.55078125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5764923095703
+  },
+  {
+    "epoch": 18,
+    "loss": 0.4279027718764085,
+    "validation": 76.98598130841121,
+    "seconds": 0.548026688000391,
+    "elapsed": 13.757932490998428,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12639.86328125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5764923095703
+  },
+  {
+    "epoch": 19,
+    "loss": 0.4037129712792543,
+    "validation": 78.67990654205607,
+    "test": {
+      "accuracy": 80.8449074074074,
+      "macro_f1": 79.19899638147814
+    },
+    "seconds": 0.619926484001553,
+    "elapsed": 14.390750845999719,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12638.921875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756530761719
+  },
+  {
+    "epoch": 20,
+    "loss": 0.3885054886341095,
+    "validation": 75.52570093457945,
+    "seconds": 0.5430272480007261,
+    "elapsed": 14.946644884999841,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12639.53125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756530761719
+  },
+  {
+    "epoch": 21,
+    "loss": 0.3960712981911806,
+    "validation": 76.63551401869158,
+    "seconds": 0.5410354859996005,
+    "elapsed": 15.500200372998734,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12639.53515625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756530761719
+  },
+  {
+    "epoch": 22,
+    "loss": 0.38587999229247755,
+    "validation": 74.29906542056075,
+    "seconds": 0.5502938209992863,
+    "elapsed": 16.06315357999847,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12643.203125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756530761719
+  },
+  {
+    "epoch": 23,
+    "loss": 0.3827924963373404,
+    "validation": 69.85981308411215,
+    "seconds": 0.5530081879987847,
+    "elapsed": 16.628110153998932,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12650.29296875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756492614746
+  },
+  {
+    "epoch": 24,
+    "loss": 0.3694627353778252,
+    "validation": 77.68691588785047,
+    "seconds": 0.5373818389998632,
+    "elapsed": 17.177814151998973,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12654.96484375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756492614746
+  },
+  {
+    "epoch": 25,
+    "loss": 0.37815214922794926,
+    "validation": 77.39485981308411,
+    "seconds": 0.5371438330003002,
+    "elapsed": 17.727740568998342,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12656.921875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756492614746
+  },
+  {
+    "epoch": 26,
+    "loss": 0.34836429414840847,
+    "validation": 69.85981308411215,
+    "seconds": 0.5408366760002536,
+    "elapsed": 18.281073582998943,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12657.2109375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756492614746
+  },
+  {
+    "epoch": 27,
+    "loss": 0.35539648280693936,
+    "validation": 77.2196261682243,
+    "seconds": 0.5528278180008783,
+    "elapsed": 18.8462423209985,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12663.26171875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 28,
+    "loss": 0.3318169919344095,
+    "validation": 74.24065420560748,
+    "seconds": 0.5388052689995675,
+    "elapsed": 19.39839194599881,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12663.65625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 29,
+    "loss": 0.3272692753145328,
+    "validation": 76.86915887850468,
+    "seconds": 0.5398555459996714,
+    "elapsed": 19.950376646998848,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12665.03515625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 30,
+    "loss": 0.3213401720500909,
+    "validation": 75.46728971962617,
+    "seconds": 0.5445140749998245,
+    "elapsed": 20.50779668299947,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12666.58203125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 31,
+    "loss": 0.3124874108112775,
+    "validation": 77.2196261682243,
+    "seconds": 0.543635941001412,
+    "elapsed": 21.065401017000113,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.8359375,
+    "available_ram_mib": 12667.76953125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 32,
+    "loss": 0.32057842497642225,
+    "validation": 77.33644859813083,
+    "seconds": 0.5421601790003479,
+    "elapsed": 21.61962969399974,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12668.31640625,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 33,
+    "loss": 0.293924098691115,
+    "validation": 77.27803738317756,
+    "seconds": 0.5427609480011597,
+    "elapsed": 22.174888744999407,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12671.21484375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756454467773
+  },
+  {
+    "epoch": 34,
+    "loss": 0.2983631371305539,
+    "validation": 74.47429906542055,
+    "seconds": 0.5420025019993773,
+    "elapsed": 22.72936159799974,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12675.80078125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756416320801
+  },
+  {
+    "epoch": 35,
+    "loss": 0.29487397980231506,
+    "validation": 73.71495327102804,
+    "seconds": 0.5389853770011541,
+    "elapsed": 23.28100809099851,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12675.953125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 36,
+    "loss": 0.28452191458871734,
+    "validation": 70.44392523364486,
+    "seconds": 0.5377586680006061,
+    "elapsed": 23.831367339998906,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12677.796875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 37,
+    "loss": 0.2625240391263595,
+    "validation": 76.51869158878505,
+    "seconds": 0.5419613949998165,
+    "elapsed": 24.38580250599989,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12677.79296875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 38,
+    "loss": 0.2709182102519732,
+    "validation": 73.36448598130842,
+    "seconds": 0.5464521439989767,
+    "elapsed": 24.944727517999127,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12680.203125,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 39,
+    "loss": 0.27952249434131843,
+    "validation": 74.88317757009347,
+    "seconds": 0.543665866000083,
+    "elapsed": 25.501003249999485,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12680.35546875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 40,
+    "loss": 0.26148068417723364,
+    "validation": 75.64252336448598,
+    "seconds": 0.537442454999109,
+    "elapsed": 26.05144223299976,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12681.24609375,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756378173828
+  },
+  {
+    "epoch": 41,
+    "loss": 0.2562248016206118,
+    "validation": 75.70093457943925,
+    "seconds": 0.5396588669991615,
+    "elapsed": 26.603627843998765,
+    "peak_cuda_mib": 267.283203125,
+    "rss_mib": 1744.84765625,
+    "available_ram_mib": 12681.2421875,
+    "free_gpu_mib": 14559.0,
+    "free_disk_gib": 787.5756340026855
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "checkpoint": "runs/FD001/0/epoch-9.pt",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "batch": [
+    100,
+    6,
+    14,
+    5
+  ],
+  "model_forward": "(X)",
+  "block_forward": "(input)",
+  "mpnn_forward": "(X, A)",
+  "native_adj_call": "FC_STGNN_RUL.forward() got an unexpected keyword argument 'adj'",
+  "branches": [
+    {
+      "stride": 1,
+      "graph_shape": [
+        500,
+        28,
+        28
+      ],
+      "output": [
+        100,
+        5,
+        14,
+        8
+      ],
+      "row_sum_range": [
+        1.7000079154968262,
+        1.9996358156204224
+      ],
+      "max_asymmetry": 0.9584169387817383,
+      "max_change_first_two_inputs": 0.6713681817054749,
+      "max_change_first_two_windows": 0.4704132676124573,
+      "first_window_edge_1_from_0": [
+        0.010522943921387196,
+        0.3333333432674408,
+        0.0
+      ]
+    },
+    {
+      "stride": 2,
+      "graph_shape": [
+        300,
+        28,
+        28
+      ],
+      "output": [
+        100,
+        3,
+        14,
+        8
+      ],
+      "row_sum_range": [
+        1.7004077434539795,
+        1.9995250701904297
+      ],
+      "max_asymmetry": 0.905302882194519,
+      "max_change_first_two_inputs": 0.40612614154815674,
+      "max_change_first_two_windows": 0.3367021381855011,
+      "first_window_edge_1_from_0": [
+        0.09564635157585144,
+        0.3333333432674408,
+        0.0
+      ]
+    }
+  ],
+  "baseline": {
+    "rmse": 11.926177711404408,
+    "score": 236.8241670154206
+  },
+  "differences_in_cycles": {
+    "native_vs_ring": {
+      "mean_abs": 16.512887954711914,
+      "max_abs": 40.53020477294922,
+      "count_gt_1e_4": 100
+    },
+    "native_vs_reverse": {
+      "mean_abs": 15.986428260803223,
+      "max_abs": 34.44004821777344,
+      "count_gt_1e_4": 100
+    },
+    "ring_vs_reverse": {
+      "mean_abs": 5.3228678703308105,
+      "max_abs": 25.12755584716797,
+      "count_gt_1e_4": 100
+    },
+    "native_vs_restored": {
+      "mean_abs": 0.0,
+      "max_abs": 0.0,
+      "count_gt_1e_4": 0
+    }
+  },
+  "checks": "passed"
+}

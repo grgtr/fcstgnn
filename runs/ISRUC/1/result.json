@@ -1,0 +1,19 @@
+{
+  "name": "ISRUC",
+  "seed": 1,
+  "github": {
+    "epoch": 24,
+    "validation": 81.95093457943925,
+    "accuracy": 79.10879629629629,
+    "macro_f1": 76.7693140695533
+  },
+  "validation_only": {
+    "epoch": 24,
+    "validation": 81.95093457943925,
+    "accuracy": 79.10879629629629,
+    "macro_f1": 76.7693140695533
+  },
+  "seconds": 26.25661607300026,
+  "epochs": 41,
+  "peak_cuda_mib": 267.283203125
+}
